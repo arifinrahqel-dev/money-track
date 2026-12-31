@@ -1,5 +1,5 @@
-/* MoneyTrack v1.6.3 PWA shell cache. No transaction data is sent to this service worker. */
-const CACHE_NAME = 'moneytrack-v1-6-3-shell';
+/* Where's My Money v1.6.4 PWA shell cache. No transaction data is sent to this service worker. */
+const CACHE_NAME = 'moneytrack-v1-6-4-shell';
 const BASE_URL = new URL('./', self.registration.scope);
 const APP_SHELL = [
   BASE_URL.href,
